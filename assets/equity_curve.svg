@@ -18,11 +18,11 @@
   
   <text x="810" y="32" text-anchor="end" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
     <tspan fill="#8b949e">目前權益: </tspan>
-    <tspan fill="#f0f6fc" font-weight="bold">401.04 USDT</tspan>
+    <tspan fill="#f0f6fc" font-weight="bold">397.20 USDT</tspan>
     <tspan fill="#8b949e"> | 報酬: </tspan>
-    <tspan fill="#10b981" font-weight="bold">+5.18%</tspan>
+    <tspan fill="#10b981" font-weight="bold">+4.17%</tspan>
     <tspan fill="#8b949e"> (超額: </tspan>
-    <tspan fill="#38bdf8" font-weight="bold">+45.32%</tspan><tspan fill="#8b949e">)</tspan>
+    <tspan fill="#38bdf8" font-weight="bold">+38.95%</tspan><tspan fill="#8b949e">)</tspan>
   </text>
 
   <!-- 刻度與網格 -->
@@ -47,29 +47,29 @@
   <line x1="75" y1="114.8" x2="810" y2="114.8" stroke="#6e7681" stroke-width="1.2"/>
 
   <!-- BTC 基準曲線 -->
-  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 103.3,115.3 131.5,122.9 159.8,132.3 188.1,153.7 216.3,185.2 244.6,177.1 272.9,180.5 301.2,194.7 329.4,199.0 357.7,225.8 386.0,211.8 414.2,209.4 442.5,206.4 470.8,217.3 499.0,215.1 527.3,209.5 555.6,216.4 583.8,219.8 612.1,211.7 640.4,229.5 668.7,211.0 696.9,216.8 725.2,272.9 753.5,299.6 781.7,335.0 810.0,329.9" opacity="0.85"/>
+  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 102.2,115.3 129.4,122.9 156.7,132.3 183.9,153.7 211.1,185.2 238.3,177.1 265.6,180.5 292.8,194.7 320.0,199.0 347.2,225.8 374.4,211.8 401.7,209.4 428.9,206.4 456.1,217.3 483.3,215.1 510.6,209.5 537.8,216.4 565.0,219.8 592.2,211.7 619.4,229.5 646.7,211.0 673.9,216.8 701.1,272.9 728.3,299.6 755.6,335.0 782.8,310.6 810.0,301.2" opacity="0.85"/>
 
   <!-- 機器人面積與折線 -->
-  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 103.3,114.9 131.5,116.0 159.8,116.6 188.1,111.6 216.3,105.6 244.6,107.7 272.9,107.0 301.2,104.6 329.4,103.8 357.7,96.4 386.0,100.2 414.2,101.2 442.5,101.2 470.8,101.2 499.0,101.2 527.3,101.2 555.6,101.2 583.8,101.2 612.1,101.6 640.4,101.6 668.7,106.4 696.9,106.4 725.2,100.8 753.5,95.0 781.7,85.0 810.0,87.0 810.0,114.8"/>
-  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 103.3,114.9 131.5,116.0 159.8,116.6 188.1,111.6 216.3,105.6 244.6,107.7 272.9,107.0 301.2,104.6 329.4,103.8 357.7,96.4 386.0,100.2 414.2,101.2 442.5,101.2 470.8,101.2 499.0,101.2 527.3,101.2 555.6,101.2 583.8,101.2 612.1,101.6 640.4,101.6 668.7,106.4 696.9,106.4 725.2,100.8 753.5,95.0 781.7,85.0 810.0,87.0" filter="url(#glow)"/>
+  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 102.2,114.9 129.4,116.0 156.7,116.6 183.9,111.6 211.1,105.6 238.3,107.7 265.6,107.0 292.8,104.6 320.0,103.8 347.2,96.4 374.4,100.2 401.7,101.2 428.9,101.2 456.1,101.2 483.3,101.2 510.6,101.2 537.8,101.2 565.0,101.2 592.2,101.6 619.4,101.6 646.7,106.4 673.9,106.4 701.1,100.8 728.3,95.0 755.6,85.0 782.8,91.6 810.0,92.4 810.0,114.8"/>
+  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 102.2,114.9 129.4,116.0 156.7,116.6 183.9,111.6 211.1,105.6 238.3,107.7 265.6,107.0 292.8,104.6 320.0,103.8 347.2,96.4 374.4,100.2 401.7,101.2 428.9,101.2 456.1,101.2 483.3,101.2 510.6,101.2 537.8,101.2 565.0,101.2 592.2,101.6 619.4,101.6 646.7,106.4 673.9,106.4 701.1,100.8 728.3,95.0 755.6,85.0 782.8,91.6 810.0,92.4" filter="url(#glow)"/>
 
   <!-- X 軸標籤 -->
   
         <text x="75.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-10</text>
         
-        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-06</text>
+        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-07</text>
         
-        <text x="442.5" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-23</text>
+        <text x="456.1" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-24</text>
         
 
   <!-- 圖例 (Legend) -->
   <g transform="translate(75, 400)">
     <!-- 機器人 -->
     <line x1="0" y1="-4" x2="18" y2="-4" stroke="#10b981" stroke-width="3"/>
-    <text x="24" y="0" fill="#f0f6fc" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">實盤策略 (+5.18%)</text>
+    <text x="24" y="0" fill="#f0f6fc" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">實盤策略 (+4.17%)</text>
     
     <!-- BTC 基準 -->
     <line x1="150" y1="-4" x2="168" y2="-4" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3,3"/>
-    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-40.14%)</text>
+    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-34.78%)</text>
   </g>
 </svg>
