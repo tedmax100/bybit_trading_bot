@@ -41,5 +41,5 @@ class Settings:
 SETTINGS = Settings()
 
 # 現貨白名單 (第一層,流動性高;排除迷因幣)。實盤另需每日檢查 30 日成交額中位數。
-SPOT_WHITELIST = frozenset({"BTCUSDT", "ETHUSDT", "LINKUSDT", "XRPUSDT", "SOLUSDT", "ENAUSDT", "AAVEUSDT"})
+SPOT_WHITELIST = frozenset({"BTCUSDT", "ETHUSDT", "LINKUSDT", "XRPUSDT", "SOLUSDT", "ENAUSDT", "AAVEUSDT", "XAUTUSDT"})
 MIN_ORDER_USDT = 5.0
