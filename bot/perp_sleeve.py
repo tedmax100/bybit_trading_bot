@@ -5,7 +5,7 @@
   分數 >= 5/6 才准做多,<= 1/6 才准做空;中間不開新倉。
 - 進場:4 小時收盤突破前 5 天的最高 (做多) / 最低 (做空)。
 - 出場:反向突破前 2 天的高低點、趨勢分數翻過 0.5、或持有滿 5 天。
-- 部位:每檔固定一口最小下單量 (BTC 0.001、ETH 0.01),槓桿 2 倍。不加碼、不攤平。
+- 部位:每檔固定一口小量 (BTC 0.001、ETH 0.01、XAUT 0.002、XRP 10),槓桿 2 倍。不加碼、不攤平。
 
 冪等:以「最後一根已收盤的 4 小時 K 線」為單位,同一根只決策一次。
 模擬 (PaperExec) 用標記價撮合;實盤 (LiveExec) 需 LIVE=1 且 PERP_LIVE=1 才會送單。
@@ -31,7 +31,8 @@ LO_SCORE, HI_SCORE = 1 / 6, 5 / 6
 LEV = 2
 FEE, MMR = 0.00055, 0.005              # taker 手續費、維持保證金率 (模擬強平用)
 STOP_PCT = 0.10                        # 實盤:掛在交易所的保護性停損 (兩次執行之間的保險)
-QTY = {"BTCUSDT": 0.001, "ETHUSDT": 0.01}
+# XAUT/XRP 的最小下單量名目不到 Bybit 的 5 USDT 下限,所以各取約 8 USDT 的量 (XAUT 0.002、XRP 10)
+QTY = {"BTCUSDT": 0.001, "ETHUSDT": 0.01, "XAUTUSDT": 0.002, "XRPUSDT": 10.0}
 if os.getenv("PERP_QTY"):              # 例: PERP_QTY=ETHUSDT:0.01 (只做 ETH 一口)
     QTY = {k: float(v) for k, v in (x.split(":") for x in os.environ["PERP_QTY"].split(","))}
 ENABLED = os.getenv("PERP_ENABLED", "0") == "1"
