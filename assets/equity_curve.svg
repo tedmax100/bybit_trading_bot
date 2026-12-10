@@ -22,7 +22,7 @@
     <tspan fill="#8b949e"> | 報酬: </tspan>
     <tspan fill="#10b981" font-weight="bold">+4.17%</tspan>
     <tspan fill="#8b949e"> (超額: </tspan>
-    <tspan fill="#38bdf8" font-weight="bold">+38.82%</tspan><tspan fill="#8b949e">)</tspan>
+    <tspan fill="#38bdf8" font-weight="bold">+38.80%</tspan><tspan fill="#8b949e">)</tspan>
   </text>
 
   <!-- 刻度與網格 -->
@@ -47,19 +47,19 @@
   <line x1="75" y1="114.8" x2="810" y2="114.8" stroke="#6e7681" stroke-width="1.2"/>
 
   <!-- BTC 基準曲線 -->
-  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 100.3,115.3 125.7,122.9 151.0,132.3 176.4,153.7 201.7,185.2 227.1,177.1 252.4,180.5 277.8,194.7 303.1,199.0 328.4,225.8 353.8,211.8 379.1,209.4 404.5,206.4 429.8,217.3 455.2,215.1 480.5,209.5 505.9,216.4 531.2,219.8 556.6,211.7 581.9,229.5 607.2,211.0 632.6,216.8 657.9,272.9 683.3,299.6 708.6,335.0 734.0,310.6 759.3,304.6 784.7,303.4 810.0,300.5" opacity="0.85"/>
+  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 99.5,115.3 124.0,122.9 148.5,132.3 173.0,153.7 197.5,185.2 222.0,177.1 246.5,180.5 271.0,194.7 295.5,199.0 320.0,225.8 344.5,211.8 369.0,209.4 393.5,206.4 418.0,217.3 442.5,215.1 467.0,209.5 491.5,216.4 516.0,219.8 540.5,211.7 565.0,229.5 589.5,211.0 614.0,216.8 638.5,272.9 663.0,299.6 687.5,335.0 712.0,310.6 736.5,304.6 761.0,303.4 785.5,287.4 810.0,300.4" opacity="0.85"/>
 
   <!-- 機器人面積與折線 -->
-  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 100.3,114.9 125.7,116.0 151.0,116.6 176.4,111.6 201.7,105.6 227.1,107.7 252.4,107.0 277.8,104.6 303.1,103.8 328.4,96.4 353.8,100.2 379.1,101.2 404.5,101.2 429.8,101.2 455.2,101.2 480.5,101.2 505.9,101.2 531.2,101.2 556.6,101.6 581.9,101.6 607.2,106.4 632.6,106.4 657.9,100.8 683.3,95.0 708.6,85.0 734.0,91.6 759.3,92.4 784.7,92.4 810.0,92.4 810.0,114.8"/>
-  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 100.3,114.9 125.7,116.0 151.0,116.6 176.4,111.6 201.7,105.6 227.1,107.7 252.4,107.0 277.8,104.6 303.1,103.8 328.4,96.4 353.8,100.2 379.1,101.2 404.5,101.2 429.8,101.2 455.2,101.2 480.5,101.2 505.9,101.2 531.2,101.2 556.6,101.6 581.9,101.6 607.2,106.4 632.6,106.4 657.9,100.8 683.3,95.0 708.6,85.0 734.0,91.6 759.3,92.4 784.7,92.4 810.0,92.4" filter="url(#glow)"/>
+  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 99.5,114.9 124.0,116.0 148.5,116.6 173.0,111.6 197.5,105.6 222.0,107.7 246.5,107.0 271.0,104.6 295.5,103.8 320.0,96.4 344.5,100.2 369.0,101.2 393.5,101.2 418.0,101.2 442.5,101.2 467.0,101.2 491.5,101.2 516.0,101.2 540.5,101.6 565.0,101.6 589.5,106.4 614.0,106.4 638.5,100.8 663.0,95.0 687.5,85.0 712.0,91.6 736.5,92.4 761.0,92.4 785.5,92.4 810.0,92.4 810.0,114.8"/>
+  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 99.5,114.9 124.0,116.0 148.5,116.6 173.0,111.6 197.5,105.6 222.0,107.7 246.5,107.0 271.0,104.6 295.5,103.8 320.0,96.4 344.5,100.2 369.0,101.2 393.5,101.2 418.0,101.2 442.5,101.2 467.0,101.2 491.5,101.2 516.0,101.2 540.5,101.6 565.0,101.6 589.5,106.4 614.0,106.4 638.5,100.8 663.0,95.0 687.5,85.0 712.0,91.6 736.5,92.4 761.0,92.4 785.5,92.4 810.0,92.4" filter="url(#glow)"/>
 
   <!-- X 軸標籤 -->
   
         <text x="75.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-10</text>
         
-        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-09</text>
+        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-10</text>
         
-        <text x="455.2" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-25</text>
+        <text x="442.5" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-25</text>
         
 
   <!-- 圖例 (Legend) -->
@@ -70,6 +70,6 @@
     
     <!-- BTC 基準 -->
     <line x1="150" y1="-4" x2="168" y2="-4" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3,3"/>
-    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-34.65%)</text>
+    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-34.63%)</text>
   </g>
 </svg>
