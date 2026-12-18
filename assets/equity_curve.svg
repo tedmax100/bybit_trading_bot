@@ -18,11 +18,11 @@
   
   <text x="810" y="32" text-anchor="end" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
     <tspan fill="#8b949e">目前權益: </tspan>
-    <tspan fill="#f0f6fc" font-weight="bold">397.61 USDT</tspan>
+    <tspan fill="#f0f6fc" font-weight="bold">396.39 USDT</tspan>
     <tspan fill="#8b949e"> | 報酬: </tspan>
-    <tspan fill="#10b981" font-weight="bold">+4.28%</tspan>
+    <tspan fill="#10b981" font-weight="bold">+3.96%</tspan>
     <tspan fill="#8b949e"> (超額: </tspan>
-    <tspan fill="#38bdf8" font-weight="bold">+43.22%</tspan><tspan fill="#8b949e">)</tspan>
+    <tspan fill="#38bdf8" font-weight="bold">+43.28%</tspan><tspan fill="#8b949e">)</tspan>
   </text>
 
   <!-- 刻度與網格 -->
@@ -47,29 +47,29 @@
   <line x1="75" y1="114.8" x2="810" y2="114.8" stroke="#6e7681" stroke-width="1.2"/>
 
   <!-- BTC 基準曲線 -->
-  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 94.9,115.3 114.7,122.9 134.6,132.3 154.5,153.7 174.3,185.2 194.2,177.1 214.1,180.5 233.9,194.7 253.8,199.0 273.6,225.8 293.5,211.8 313.4,209.4 333.2,206.4 353.1,217.3 373.0,215.1 392.8,209.5 412.7,216.4 432.6,219.8 452.4,211.7 472.3,229.5 492.2,211.0 512.0,216.8 531.9,272.9 551.8,299.6 571.6,335.0 591.5,310.6 611.4,304.6 631.2,303.4 651.1,287.4 670.9,304.9 690.8,312.3 710.7,303.9 730.5,302.9 750.4,311.8 770.3,320.9 790.1,332.7 810.0,323.5" opacity="0.85"/>
+  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 94.3,115.3 113.7,122.9 133.0,132.3 152.4,153.7 171.7,185.2 191.1,177.1 210.4,180.5 229.7,194.7 249.1,199.0 268.4,225.8 287.8,211.8 307.1,209.4 326.4,206.4 345.8,217.3 365.1,215.1 384.5,209.5 403.8,216.4 423.2,219.8 442.5,211.7 461.8,229.5 481.2,211.0 500.5,216.8 519.9,272.9 539.2,299.6 558.6,335.0 577.9,310.6 597.2,304.6 616.6,303.4 635.9,287.4 655.3,304.9 674.6,312.3 693.9,303.9 713.3,302.9 732.6,311.8 752.0,320.9 771.3,332.7 790.7,317.7 810.0,325.5" opacity="0.85"/>
 
   <!-- 機器人面積與折線 -->
-  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 94.9,114.9 114.7,116.0 134.6,116.6 154.5,111.6 174.3,105.6 194.2,107.7 214.1,107.0 233.9,104.6 253.8,103.8 273.6,96.4 293.5,100.2 313.4,101.2 333.2,101.2 353.1,101.2 373.0,101.2 392.8,101.2 412.7,101.2 432.6,101.2 452.4,101.6 472.3,101.6 492.2,106.4 512.0,106.4 531.9,100.8 551.8,95.0 571.6,85.0 591.5,91.6 611.4,92.4 631.2,92.4 651.1,92.4 670.9,92.3 690.8,92.3 710.7,92.6 730.5,92.7 750.4,92.7 770.3,92.6 790.1,89.2 810.0,91.9 810.0,114.8"/>
-  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 94.9,114.9 114.7,116.0 134.6,116.6 154.5,111.6 174.3,105.6 194.2,107.7 214.1,107.0 233.9,104.6 253.8,103.8 273.6,96.4 293.5,100.2 313.4,101.2 333.2,101.2 353.1,101.2 373.0,101.2 392.8,101.2 412.7,101.2 432.6,101.2 452.4,101.6 472.3,101.6 492.2,106.4 512.0,106.4 531.9,100.8 551.8,95.0 571.6,85.0 591.5,91.6 611.4,92.4 631.2,92.4 651.1,92.4 670.9,92.3 690.8,92.3 710.7,92.6 730.5,92.7 750.4,92.7 770.3,92.6 790.1,89.2 810.0,91.9" filter="url(#glow)"/>
+  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 94.3,114.9 113.7,116.0 133.0,116.6 152.4,111.6 171.7,105.6 191.1,107.7 210.4,107.0 229.7,104.6 249.1,103.8 268.4,96.4 287.8,100.2 307.1,101.2 326.4,101.2 345.8,101.2 365.1,101.2 384.5,101.2 403.8,101.2 423.2,101.2 442.5,101.6 461.8,101.6 481.2,106.4 500.5,106.4 519.9,100.8 539.2,95.0 558.6,85.0 577.9,91.6 597.2,92.4 616.6,92.4 635.9,92.4 655.3,92.3 674.6,92.3 693.9,92.6 713.3,92.7 732.6,92.7 752.0,92.6 771.3,89.2 790.7,93.7 810.0,93.6 810.0,114.8"/>
+  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 94.3,114.9 113.7,116.0 133.0,116.6 152.4,111.6 171.7,105.6 191.1,107.7 210.4,107.0 229.7,104.6 249.1,103.8 268.4,96.4 287.8,100.2 307.1,101.2 326.4,101.2 345.8,101.2 365.1,101.2 384.5,101.2 403.8,101.2 423.2,101.2 442.5,101.6 461.8,101.6 481.2,106.4 500.5,106.4 519.9,100.8 539.2,95.0 558.6,85.0 577.9,91.6 597.2,92.4 616.6,92.4 635.9,92.4 655.3,92.3 674.6,92.3 693.9,92.6 713.3,92.7 732.6,92.7 752.0,92.6 771.3,89.2 790.7,93.7 810.0,93.6" filter="url(#glow)"/>
 
   <!-- X 軸標籤 -->
   
         <text x="75.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-10</text>
         
-        <text x="452.4" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-29</text>
+        <text x="442.5" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-29</text>
         
-        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-17</text>
+        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-18</text>
         
 
   <!-- 圖例 (Legend) -->
   <g transform="translate(75, 400)">
     <!-- 機器人 -->
     <line x1="0" y1="-4" x2="18" y2="-4" stroke="#10b981" stroke-width="3"/>
-    <text x="24" y="0" fill="#f0f6fc" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">實盤策略 (+4.28%)</text>
+    <text x="24" y="0" fill="#f0f6fc" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">實盤策略 (+3.96%)</text>
     
     <!-- BTC 基準 -->
     <line x1="150" y1="-4" x2="168" y2="-4" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3,3"/>
-    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-38.94%)</text>
+    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-39.32%)</text>
   </g>
 </svg>
