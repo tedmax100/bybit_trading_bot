@@ -18,11 +18,11 @@
   
   <text x="810" y="32" text-anchor="end" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
     <tspan fill="#8b949e">目前權益: </tspan>
-    <tspan fill="#f0f6fc" font-weight="bold">396.39 USDT</tspan>
+    <tspan fill="#f0f6fc" font-weight="bold">396.43 USDT</tspan>
     <tspan fill="#8b949e"> | 報酬: </tspan>
-    <tspan fill="#10b981" font-weight="bold">+3.96%</tspan>
+    <tspan fill="#10b981" font-weight="bold">+3.97%</tspan>
     <tspan fill="#8b949e"> (超額: </tspan>
-    <tspan fill="#38bdf8" font-weight="bold">+43.28%</tspan><tspan fill="#8b949e">)</tspan>
+    <tspan fill="#38bdf8" font-weight="bold">+40.26%</tspan><tspan fill="#8b949e">)</tspan>
   </text>
 
   <!-- 刻度與網格 -->
@@ -47,29 +47,29 @@
   <line x1="75" y1="114.8" x2="810" y2="114.8" stroke="#6e7681" stroke-width="1.2"/>
 
   <!-- BTC 基準曲線 -->
-  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 94.3,115.3 113.7,122.9 133.0,132.3 152.4,153.7 171.7,185.2 191.1,177.1 210.4,180.5 229.7,194.7 249.1,199.0 268.4,225.8 287.8,211.8 307.1,209.4 326.4,206.4 345.8,217.3 365.1,215.1 384.5,209.5 403.8,216.4 423.2,219.8 442.5,211.7 461.8,229.5 481.2,211.0 500.5,216.8 519.9,272.9 539.2,299.6 558.6,335.0 577.9,310.6 597.2,304.6 616.6,303.4 635.9,287.4 655.3,304.9 674.6,312.3 693.9,303.9 713.3,302.9 732.6,311.8 752.0,320.9 771.3,332.7 790.7,317.7 810.0,325.5" opacity="0.85"/>
+  <polyline fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4,4" points="75.0,114.8 93.8,115.3 112.7,122.9 131.5,132.3 150.4,153.7 169.2,185.2 188.1,177.1 206.9,180.5 225.8,194.7 244.6,199.0 263.5,225.8 282.3,211.8 301.2,209.4 320.0,206.4 338.8,217.3 357.7,215.1 376.5,209.5 395.4,216.4 414.2,219.8 433.1,211.7 451.9,229.5 470.8,211.0 489.6,216.8 508.5,272.9 527.3,299.6 546.2,335.0 565.0,310.6 583.8,304.6 602.7,303.4 621.5,287.4 640.4,304.9 659.2,312.3 678.1,303.9 696.9,302.9 715.8,311.8 734.6,320.9 753.5,332.7 772.3,317.7 791.2,318.8 810.0,309.3" opacity="0.85"/>
 
   <!-- 機器人面積與折線 -->
-  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 94.3,114.9 113.7,116.0 133.0,116.6 152.4,111.6 171.7,105.6 191.1,107.7 210.4,107.0 229.7,104.6 249.1,103.8 268.4,96.4 287.8,100.2 307.1,101.2 326.4,101.2 345.8,101.2 365.1,101.2 384.5,101.2 403.8,101.2 423.2,101.2 442.5,101.6 461.8,101.6 481.2,106.4 500.5,106.4 519.9,100.8 539.2,95.0 558.6,85.0 577.9,91.6 597.2,92.4 616.6,92.4 635.9,92.4 655.3,92.3 674.6,92.3 693.9,92.6 713.3,92.7 732.6,92.7 752.0,92.6 771.3,89.2 790.7,93.7 810.0,93.6 810.0,114.8"/>
-  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 94.3,114.9 113.7,116.0 133.0,116.6 152.4,111.6 171.7,105.6 191.1,107.7 210.4,107.0 229.7,104.6 249.1,103.8 268.4,96.4 287.8,100.2 307.1,101.2 326.4,101.2 345.8,101.2 365.1,101.2 384.5,101.2 403.8,101.2 423.2,101.2 442.5,101.6 461.8,101.6 481.2,106.4 500.5,106.4 519.9,100.8 539.2,95.0 558.6,85.0 577.9,91.6 597.2,92.4 616.6,92.4 635.9,92.4 655.3,92.3 674.6,92.3 693.9,92.6 713.3,92.7 732.6,92.7 752.0,92.6 771.3,89.2 790.7,93.7 810.0,93.6" filter="url(#glow)"/>
+  <polygon fill="url(#botGrad)" points="75.0,114.8 75.0,114.8 93.8,114.9 112.7,116.0 131.5,116.6 150.4,111.6 169.2,105.6 188.1,107.7 206.9,107.0 225.8,104.6 244.6,103.8 263.5,96.4 282.3,100.2 301.2,101.2 320.0,101.2 338.8,101.2 357.7,101.2 376.5,101.2 395.4,101.2 414.2,101.2 433.1,101.6 451.9,101.6 470.8,106.4 489.6,106.4 508.5,100.8 527.3,95.0 546.2,85.0 565.0,91.6 583.8,92.4 602.7,92.4 621.5,92.4 640.4,92.3 659.2,92.3 678.1,92.6 696.9,92.7 715.8,92.7 734.6,92.6 753.5,89.2 772.3,93.7 791.2,93.5 810.0,93.5 810.0,114.8"/>
+  <polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,114.8 93.8,114.9 112.7,116.0 131.5,116.6 150.4,111.6 169.2,105.6 188.1,107.7 206.9,107.0 225.8,104.6 244.6,103.8 263.5,96.4 282.3,100.2 301.2,101.2 320.0,101.2 338.8,101.2 357.7,101.2 376.5,101.2 395.4,101.2 414.2,101.2 433.1,101.6 451.9,101.6 470.8,106.4 489.6,106.4 508.5,100.8 527.3,95.0 546.2,85.0 565.0,91.6 583.8,92.4 602.7,92.4 621.5,92.4 640.4,92.3 659.2,92.3 678.1,92.6 696.9,92.7 715.8,92.7 734.6,92.6 753.5,89.2 772.3,93.7 791.2,93.5 810.0,93.5" filter="url(#glow)"/>
 
   <!-- X 軸標籤 -->
   
         <text x="75.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-10</text>
         
-        <text x="442.5" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-29</text>
+        <text x="451.9" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-11-30</text>
         
-        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-18</text>
+        <text x="810.0" y="382" fill="#8b949e" font-size="11" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">2026-12-19</text>
         
 
   <!-- 圖例 (Legend) -->
   <g transform="translate(75, 400)">
     <!-- 機器人 -->
     <line x1="0" y1="-4" x2="18" y2="-4" stroke="#10b981" stroke-width="3"/>
-    <text x="24" y="0" fill="#f0f6fc" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">實盤策略 (+3.96%)</text>
+    <text x="24" y="0" fill="#f0f6fc" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">實盤策略 (+3.97%)</text>
     
     <!-- BTC 基準 -->
     <line x1="150" y1="-4" x2="168" y2="-4" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3,3"/>
-    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-39.32%)</text>
+    <text x="174" y="0" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif">BTC 持有基準 (-36.29%)</text>
   </g>
 </svg>
